@@ -1,5 +1,10 @@
 # 🚀 HireMind AI — Hugging Face Integrated ATS Resume Analyzer
 
+## 🌐 Live Application
+
+[Open HireMind AI](https://hiremind-ai-hf-gucwnzre3exxwq6uqe5wu4.streamlit.app/)
+
+
 > An AI-powered Applicant Tracking System (ATS) that analyzes resumes, validates technical skills against project/experience evidence, compares resumes with job descriptions, and generates a comprehensive ATS score — while offloading heavy semantic ML inference to a private Hugging Face service.
 
 ---
